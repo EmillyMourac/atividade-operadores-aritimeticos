@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("atividade operadores aritimeticos")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+50a634db265f3430c5d8a0f73764dd22f540ccc0")]
 [assembly: System.Reflection.AssemblyProductAttribute("atividade operadores aritimeticos")]
 [assembly: System.Reflection.AssemblyTitleAttribute("atividade operadores aritimeticos")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
