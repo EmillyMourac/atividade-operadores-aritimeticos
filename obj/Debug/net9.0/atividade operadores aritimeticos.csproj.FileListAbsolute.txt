@@ -1,0 +1,14 @@
+C:\Users\46041579874\Desktop\workspace\LP\atividade operadores aritimeticos\obj\Debug\net9.0\atividade operadores aritimeticos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\46041579874\Desktop\workspace\LP\atividade operadores aritimeticos\obj\Debug\net9.0\atividade operadores aritimeticos.AssemblyInfoInputs.cache
+C:\Users\46041579874\Desktop\workspace\LP\atividade operadores aritimeticos\obj\Debug\net9.0\atividade operadores aritimeticos.AssemblyInfo.cs
+C:\Users\46041579874\Desktop\workspace\LP\atividade operadores aritimeticos\obj\Debug\net9.0\atividade operadores aritimeticos.csproj.CoreCompileInputs.cache
+C:\Users\46041579874\Desktop\workspace\LP\atividade operadores aritimeticos\bin\Debug\net9.0\atividade operadores aritimeticos.exe
+C:\Users\46041579874\Desktop\workspace\LP\atividade operadores aritimeticos\bin\Debug\net9.0\atividade operadores aritimeticos.deps.json
+C:\Users\46041579874\Desktop\workspace\LP\atividade operadores aritimeticos\bin\Debug\net9.0\atividade operadores aritimeticos.runtimeconfig.json
+C:\Users\46041579874\Desktop\workspace\LP\atividade operadores aritimeticos\bin\Debug\net9.0\atividade operadores aritimeticos.dll
+C:\Users\46041579874\Desktop\workspace\LP\atividade operadores aritimeticos\bin\Debug\net9.0\atividade operadores aritimeticos.pdb
+C:\Users\46041579874\Desktop\workspace\LP\atividade operadores aritimeticos\obj\Debug\net9.0\atividade operadores aritimeticos.dll
+C:\Users\46041579874\Desktop\workspace\LP\atividade operadores aritimeticos\obj\Debug\net9.0\refint\atividade operadores aritimeticos.dll
+C:\Users\46041579874\Desktop\workspace\LP\atividade operadores aritimeticos\obj\Debug\net9.0\atividade operadores aritimeticos.pdb
+C:\Users\46041579874\Desktop\workspace\LP\atividade operadores aritimeticos\obj\Debug\net9.0\atividade operadores aritimeticos.genruntimeconfig.cache
+C:\Users\46041579874\Desktop\workspace\LP\atividade operadores aritimeticos\obj\Debug\net9.0\ref\atividade operadores aritimeticos.dll
